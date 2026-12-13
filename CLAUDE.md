@@ -60,6 +60,9 @@ Lo común a todos los clientes está en el `CLAUDE.md` de la carpeta padre.
 - `menu-zona16.html` — la revista página por página, con visor y zoom.
 - `menu-zona15.html` — redirección a `index.html?sucursal=zona15#menu` (enlace viejo).
 - `menu-antigua.html` — placeholder.
+- **Crédito en el pie** (13/12/2026, aprobado por Hugo): «Diseño web: INTEGLIS» con enlace a
+  https://integlis.com/diseno-web/, en el `<p>` del copyright del `<footer>` (`span.credito-web`)
+  de `index.html`, `menu-zona16.html` y `menu-antigua.html`. Sin CSS propio.
 - `assets/menu-zona16/` revista · `assets/menu-photos/` fotos de cada platillo (ventana de
   detalle) · `assets/menu-cards/` foto grande de cada tarjeta de categoría ·
   `assets/merch/` camisetas · `assets/local-zona16/` local · `assets/brand/` logo original.
