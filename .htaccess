@@ -1,0 +1,5 @@
+# Archivos internos del proyecto: no se sirven al público
+<FilesMatch "^(CLAUDE\.md|README\.txt|\.gitignore|\.DS_Store)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/\.claude(/.*)?$
